@@ -77,6 +77,7 @@ plt.axis('off')
 
 ### Original Image
 <img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/f3758cb1-79cc-4c59-86df-50486c188ad2" />
+
 ### Opening Operation
 <img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/f27175cc-d91a-42d9-bc3f-53b24ee71f45" />
 
