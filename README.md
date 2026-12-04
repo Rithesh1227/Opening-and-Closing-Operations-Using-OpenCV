@@ -83,5 +83,6 @@ plt.axis('off')
 
 ### Closing Operation
 <img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/960362f0-4d8f-49ab-92b5-01bab19ccb51" />
+
 ## Result
 Thus, the morphological operations Opening and Closing are successfully implemented using OpenCV.
